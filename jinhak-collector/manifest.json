@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "진학사 합격예측 로컬 수집기",
+  "version": "0.1.0",
+  "description": "현재 열린 진학사 합격예측 리포트와 모의지원자 분포를 로컬 파일로 저장합니다.",
+  "permissions": ["downloads"],
+  "host_permissions": ["https://www.jinhak.com/*", "https://hijinhak.jinhak.com/*"],
+  "content_scripts": [{
+    "matches": ["https://www.jinhak.com/*", "https://hijinhak.jinhak.com/*"],
+    "js": ["collector.js"],
+    "run_at": "document_idle"
+  }]
+}
